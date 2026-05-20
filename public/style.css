@@ -1,0 +1,272 @@
+:root{
+    --az: rgb(58, 174, 216);
+    --lb:rgba(34, 172, 223, 0.3);
+    --pe:rgb(244, 162, 97);
+    --rose:rgb(255, 180, 162);
+    --wh:rgb(245, 247, 250);
+    --gr:rgb(51, 51, 51);
+
+}
+
+* {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+body{
+    background-color: var(--wh);
+}
+
+h1,h2,h3,h4,.h1,.h2,h3,.h4{
+    
+  font-family: "Cantata One", serif;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+
+.text-wh{
+  color: var(--wh);
+}
+.bg-wh{
+  background-color: var(--wh);
+}
+
+.text-lb{
+  color: var(--lb);
+}
+.bg-lb{
+  background-color: var(--lb);
+}
+
+.text-pe{
+  color: var(--pe);
+}
+.bg-pe{
+  background-color: var(--pe);
+}
+
+.text-gr{
+  color: var(--gr);
+}
+.bg-gr{
+  background-color: var(--gr);
+}
+
+/* HEADER */
+
+.hero-swiper {
+  width: 100%;
+  height: 70vh;
+}
+
+.swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+
+}
+
+
+/* NAVBAR */
+.navbar{
+    background-color: var(--az);
+    border-bottom: 1px solid var(--gr);
+    
+}
+
+.logo{
+    width: 60px;
+    transform: rotate(30deg);
+}
+.nav-link{
+    color: var(--gr);
+    font-weight: bolder;
+}
+.nav-link:hover{
+    text-shadow:2px 2px 4px var(--wh);
+    color: var(--wh);
+
+}
+
+/* Section number */
+
+.row-custom{
+  border: 1px solid var(--gr);
+  
+}
+
+/* Section Offert */
+.offert{
+  border: 2px solid var(--gr);
+  border-radius: 10px;
+}
+.btn-custom{
+  border: 2px solid var(--gr);
+  border-radius: 10px;
+  background-color: var(--az);
+  transition: 0.2s;
+  font-weight: bold;
+}
+.btn-custom:hover{
+  transform:scale(1.1) ;
+  background-color: rgb(34, 172, 223);
+  border: 2px solid var(--gr);
+  color: var(--gr);
+  box-shadow:
+    0 0 5px rgb(34, 172, 223),
+    0 0 10px rgb(34, 172, 223),
+    0 0 20px rgb(34, 172, 223),
+    0 0 40px rgba(34, 172, 223, 0.7);
+}
+
+.world-custom{
+  border:2px solid var(--gr);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Section World */
+#wrapperWorld {
+  position: relative;
+  display: inline-block;
+}
+#world {
+  display: block;
+}
+.dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: red;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  
+}
+.dot-none{
+  display: none;
+}
+
+/* Swiper 2 */
+
+    .anchor-swiper{
+      text-decoration: none;
+      color: var(--gr);
+    }
+
+    .gallery-swiper  {
+      width: 100%;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      background-color: rgba(34, 172, 223, 0.3);
+      border: 2px solid var(--gr);
+      border-radius: 10px;
+      
+    }
+
+    .gallery-swiper .swiper-slide {
+      background-position: center;
+      background-size: cover;
+      width: 300px;
+      height: 300px;
+    }
+    
+
+    .gallery-swiper img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: pointer;
+    }
+/* FOOTER */
+    .ul-footer{
+      height: 50px;
+      border-top:2px solid var(--gr) ;
+    }
+    .icon{
+      color: var(--gr);
+    }
+
+    /* ANNUNCI */
+    /* Filter */
+    
+    .box-filter{
+      background-color: var(--pe);
+      border: 2px solid var(--gr);
+      border-radius: 15px
+
+    }
+    
+    .price-btn{
+      background-color: rgb(34, 172, 223);
+      border: 2px solid var(--gr);
+      border-radius: 10px;
+      color: var(--gr);
+    }
+
+    /* CARD */
+    .card-announce{
+      background-color: rgba(34, 172, 223, 0.3);
+      border: 2px solid var(--gr);
+      border-end-end-radius: 15px;
+      
+      
+    }
+    .card-announce img{
+      width: 200px;
+      height: 200px;
+      
+    }
+
+    .card-announce button{
+      background-color: var(--pe);
+    }
+    .card-announce button:hover{
+      background-color: var(--pe);
+       box-shadow:
+      0 0 5px var(--pe),
+      0 0 10px var(--pe),
+      0 0 20px var(--pe),
+      0 0 40px var(--pe);
+    }
+
+    /* About us */
+
+    .line{
+      width: 50%;
+      border-top: 2px dotted var(--gr);
+    }
+    .point{
+      position: absolute;
+      height: 30px;
+      width: 30px;
+      background-color: var(--pe);
+      border: 2px solid var(--gr);
+      border-radius: 50%;
+      cursor: pointer;
+      bottom: -14px;
+      z-index: 1;
+      /* right: 50%; */
+    }
+    .point:hover{
+      box-shadow: 
+      0px 0px 5px var(--pe),
+      0px 0px 10px var(--pe),
+      0px 0px 20px var(--pe),
+      0px 0px 40px var(--pe);
+    }
+
+    .fa-plane{
+      bottom: -23px;
+      left:-57px;
+      z-index: 2;
+    }
+
+    .card-us{
+      background-color: var(--lb);
+      
+    }

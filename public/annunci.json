@@ -1,0 +1,182 @@
+[
+  {
+    "nome": "Parigi",
+    "descrizione": "La capitale francese, celebre per l'arte, la moda, la gastronomia e monumenti iconici come la Torre Eiffel e il Museo del Louvre.",
+    "url": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1400
+  },
+  {
+    "nome": "Tokyo",
+    "descrizione": "Una metropoli ultramoderna dove i grattacieli illuminati al neon si mescolano a templi storici e una cultura culinaria unica al mondo.",
+    "url": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1200
+  },
+  {
+    "nome": "Roma",
+    "descrizione": "La Città Eterna vanta quasi 3.000 anni di arte, architettura e cultura influenti a livello globale, dal Colosseo al Vaticano.",
+    "url": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1100
+  },
+  {
+    "nome": "New York City",
+    "descrizione": "Conosciuta come la Grande Mela, stupisce con Central Park, i teatri di Broadway, Times Square e i suoi musei di fama mondiale.",
+    "url": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 2100
+  },
+  {
+    "nome": "Londra",
+    "descrizione": "Capitale del Regno Unito, ricca di storia regale, musei gratuiti eccezionali e quartieri multiculturali vibranti.",
+    "url": "https://images.unsplash.com/photo-1513635269975-59663e0ca1ad?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1500
+  },
+  {
+    "nome": "Barcellona",
+    "descrizione": "Città cosmopolita affacciata sul Mediterraneo, famosa per l'architettura bizzarra di Gaudí e la vivace vita notturna.",
+    "url": "https://images.unsplash.com/photo-1583422843369-142e4d719943?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1000
+  },
+  {
+    "nome": "Kyoto",
+    "descrizione": "Il cuore culturale del Giappone, famoso per le sue migliaia di templi buddisti classici, i giardini, i santuari shintoisti e le geishe.",
+    "url": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1100
+  },
+  {
+    "nome": "Sydney",
+    "descrizione": "Splendida città costiera australiana definita dall'iconica Opera House, dall'imponente Harbour Bridge e dalle sue spiagge per surfisti.",
+    "url": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1600
+  },
+  {
+    "nome": "Bangkok",
+    "descrizione": "La capitale della Thailandia è celebre per i suoi templi ornati, il cibo di strada speziato e l'animata vita sui canali fluviali.",
+    "url": "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 600
+  },
+  {
+    "nome": "Reykjavik",
+    "descrizione": "Capitale dell'Islanda, punto di partenza perfetto per esplorare geyser, cascate maestose, sorgenti termali e l'aurora boreale.",
+    "url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1800
+  },
+  {
+    "nome": "Cape Town",
+    "descrizione": "Città portuale del Sudafrica dominata dalla Table Mountain, nota per i suoi vigneti, le colonie di pinguini e la storia profonda.",
+    "url": "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 900
+  },
+  {
+    "nome": "Rio de Janeiro",
+    "descrizione": "Famosa per le spiagge di Copacabana e Ipanema, la statua del Cristo Redentore e il suo travolgente Carnevale.",
+    "url": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 850
+  },
+  {
+    "nome": "Il Cairo",
+    "descrizione": "Caotica e affascinante capitale egiziana, custodisce i tesori del Museo Egizio ed è la porta d'accesso alle Piramidi di Giza.",
+    "url": "https://images.unsplash.com/photo-1600577916048-804c9191e36c?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 550
+  },
+  {
+    "nome": "Amsterdam",
+    "descrizione": "La città dei canali, delle biciclette, dei tulipani e di musei leggendari dedicati a Van Gogh e Rembrandt.",
+    "url": "https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1300
+  },
+  {
+    "nome": "Machu Picchu",
+    "descrizione": "L'incredibile cittadella inca incastonata sulle vette delle Ande peruviane, uno dei siti archeologici più suggestivi del pianeta.",
+    "url": "https://images.unsplash.com/photo-1505993597083-3bd19f7c839b?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 950
+  },
+  {
+    "nome": "Dubai",
+    "descrizione": "Città degli Emirati Arabi Uniti nota per lo shopping di lusso, l'architettura ultramoderna (Burj Khalifa) e la vivace vita notturna.",
+    "url": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1700
+  },
+  {
+    "nome": "Praga",
+    "descrizione": "Soprannominata la città delle cento torri, è celebre per la Piazza della Città Vecchia, l'Orologio Astronomico e il fascino gotico.",
+    "url": "https://images.unsplash.com/photo-1541849546-216549ae216d?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 800
+  },
+  {
+    "nome": "Bali",
+    "descrizione": "Isola indonesiana famosa per le sue montagne vulcaniche boscose, le risaie iconiche, le spiagge e le barriere coralline.",
+    "url": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 650
+  },
+  {
+    "nome": "Lisbona",
+    "descrizione": "La capitale costiera e collinare del Portogallo, famosa per i suoi tram storici, i dolci pastéis de nata e la musica Fado.",
+    "url": "https://images.unsplash.com/photo-1509840141065-e275f4a6319e?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 900
+  },
+  {
+    "nome": "San Francisco",
+    "descrizione": "Città collinare della California settentrionale, celebre per il Golden Gate Bridge, i tram storici e la famigerata isola di Alcatraz.",
+    "url": "https://images.unsplash.com/photo-1506012787146-f92b2d7d6d96?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1900
+  },
+  {
+    "nome": "Istanbul",
+    "descrizione": "L'affascinante punto d'incontro tra Europa e Asia, dove spiccano la Basilica di Santa Sofia, la Moschea Blu e il Gran Bazar.",
+    "url": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 750
+  },
+  {
+    "nome": "Maldivi",
+    "descrizione": "Stato tropicale nell'Oceano Indiano composto da oltre 1.000 isole coralline, famoso per i resort di lusso con bungalow sull'acqua.",
+    "url": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 2500
+  },
+  {
+    "nome": "Vienna",
+    "descrizione": "Capitale dell'Austria, intrisa di una ricca eredità musicale e artistica, famosa per i suoi palazzi imperiali e i caffè storici.",
+    "url": "https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1150
+  },
+  {
+    "nome": "Singapore",
+    "descrizione": "Città-stato globale e hub finanziario, famosa per i futuristici Gardens by the Bay, l'ordine impeccabile e il cibo variegato.",
+    "url": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1650
+  },
+  {
+    "nome": "Vancouver",
+    "descrizione": "Città costiera canadese circondata dalle montagne, meta ideale per chi ama la natura incontaminata, i parchi e le attività all'aperto.",
+    "url": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1450
+  },
+  {
+    "nome": "Marrakech",
+    "descrizione": "Ex città imperiale del Marocco occidentale, caratterizzata da mercati brulicanti (suq), palazzi storici e la vibrante piazza Jemaa el-Fnaa.",
+    "url": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 600
+  },
+  {
+    "nome": "Budapest",
+    "descrizione": "La capitale dell'Ungheria, divisa dal Danubio e famosa per le sue imponenti terme storiche, il Parlamento e i caratteristici Ruin Bars.",
+    "url": "https://images.unsplash.com/photo-1565426122560-61a03a74577f?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 700
+  },
+  {
+    "nome": "Atene",
+    "descrizione": "Culla della civiltà occidentale, dominata dai monumenti dell'Acropoli del V secolo a.C., come il maestoso tempio del Partenone.",
+    "url": "https://images.unsplash.com/photo-1608826980436-3a36dc4c8524?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 850
+  },
+  {
+    "nome": "Havana",
+    "descrizione": "Capitale di Cuba, celebre per le sue auto d'epoca colorate, l'architettura coloniale spagnola della Avana Vecchia e il ritmo della salsa.",
+    "url": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 700
+  },
+  {
+    "nome": "Queenstown",
+    "descrizione": "Città della Nuova Zelanda affacciata sul lago Wakatipu, considerata la capitale mondiale del turismo d'avventura e degli sport estremi.",
+    "url": "https://images.unsplash.com/photo-1578593139811-2921a28a30de?auto=format&fit=crop&w=1200&q=80",
+    "spesa_ipotetica_settimana_euro": 1550
+  }
+]
